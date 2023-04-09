@@ -1,16 +1,21 @@
-<h1 align="center">Welcome to the PhoenixBuilder wiki!</h1>
-<p align="center">
-  <a href="https://github.com/LNSSPsd/PhoenixBuilder/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL%203.0-brightgreen.svg?style=flat" alt="LICENSE"></a>
-  <a href="https://github.com/LNSSPsd/PhoenixBuilder/releases"><img src="https://img.shields.io/github/v/release/LNSSPsd/PhoenixBuilder?display_name=tag&sort=semver" alt="Releases"></a>
-  <img src="https://img.shields.io/github/stars/LNSSPsd/PhoenixBuilder.svg?style=falt" alt="Stars">
-</p>
-  
-<p align="center">
-  <a href="https://github.com/LNSSPsd/PhoenixBuilder/issues"><img src="https://img.shields.io/github/issues/LNSSPsd/PhoenixBuilder.svg?style=flat" alt="opissues"></a>
-  <a href="https://github.com/LNSSPsd/PhoenixBuilder/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed/LNSSPsd/PhoenixBuilder.svg?style=flat&color=success" alt="clissues"></a>
-  <a href="https://github.com/LNSSPsd/PhoenixBuilder/pulls"><img src="https://img.shields.io/github/issues-pr/LNSSPsd/PhoenixBuilder.svg?style=falt" alt="oppr"></a>
-  <a href="https://github.com/LNSSPsd/PhoenixBuilder/pulls?q=is%3Apr+is%3Aclosed"><img src="https://img.shields.io/github/issues-pr-closed/LNSSPsd/PhoenixBuilder.svg?style=flat&color=success" alt="clpr"></a>
-</p>
-<p align="center">
-  PhoenixBuilder is a multifunctional structure generating tool for Minecraft China Edition based on gophertunnel.
-</p>
+## 用户中心设置
+
+### 进入[FastBuilder官网](uc.fastbuilder.pro)
+
+### 注册
+
+点击注册，依次输入`用户名`、`密码`、`验证码`
+
+> 注:如果不给你注册，那可能是因: `你用户名重复(解决方法:换一个名字)`、`验证码输入错了(这验证码我感觉挺阴间的)`、`单纯网卡了`
+
+### 下单购买FB使用权
+
+点击 `用户中心标题左边的四条杠`，然后点击 `商城`，选择 `"1个月服务使用权(+1 可变SLOT)"`,并点击 `"加入购物车"`，然后再次点击点击 `用户中心标题左边的四条杠`，然后点击 `购物车`，然后点击 `自动结算` 购买
+
+### 设置
+
+购买完成后，你可以点击 `用户中心标题左边的四条杠` ，然后点击 `"用户"`，在租赁服绑定的 `"卡槽"` 里，输入你要用FB的 `租赁服号码` 
+
+> 警告:要是输入错了，你要么就等30天，要么就花钱在商城购买固定SLOT
+
+往下划，你会看到一个 `"辅助用户"` 给ta取个好名字吧(最好别带中文，可能会出bug),然后刷新网页，给辅助用户实名认证(别用未成年的，不然懂得都懂)
