@@ -39,5 +39,27 @@
 ```sh
 export PB_USE_GH_REPO=1 && export GH_DOMAIN="https://hub.fgit.ml/" && bash -c "$(curl -fsSL raw.fgit.ml/LNSSPsd/PhoenixBuilder/main/install.sh)"
 ```
+或者
+```
+export PB_USE_GH_REPO=1 && export GH_DOMAIN="https://ghproxy.com/https://github.com/" && bash -c "$(curl -fsSL https://ghproxy.com/https://raw.githubusercontent.com/LNSSPsd/PhoenixBuilder/main/install.sh)" #镜像站2
+
+export PB_USE_GH_REPO=1 && export GH_DOMAIN="https://hub.gitmirror.com/https://github.com/" && bash -c "$(curl -fsSL raw.gitmirror.com/LNSSPsd/PhoenixBuilder/main/install.sh)" #镜像站3
+
+#若无法更新，可尝试挂梯子使用github官方站更新：
+
+export PB_USE_GH_REPO=1 && bash -c "$(curl -fsSL https://raw.githubusercontent.com/LNSSPsd/PhoenixBuilder/main/install.sh)"
+
+#安装/更新FastBuilder-Dev版本您仅需将LNSSPsd/PhoenixBuilder改为rnhws-Team/PhoenixBuilder
+
+#如镜像站2,3出现无法使用的情况，您也可以将https://xxx.com/https://github.com/中的https://xxx.com/改为以下的链接：
+
+https://ghps.cc/
+
+https://gh.ddlc.top/
+```
+**若出现需要root权限的问题，请尝试使用以下命令解决**
+```sh
+which which || apt install which
+```
 
 成功会有绿色字提示你： Use command "fastbuilder" to launch it. 即代表安装成功
