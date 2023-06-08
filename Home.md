@@ -40,7 +40,7 @@
 export PB_USE_GH_REPO=1 && export GH_DOMAIN="https://hub.fgit.ml/" && bash -c "$(curl -fsSL raw.fgit.ml/LNSSPsd/PhoenixBuilder/main/install.sh)"
 ```
 或者
-```
+```sh
 export PB_USE_GH_REPO=1 && export GH_DOMAIN="https://ghproxy.com/https://github.com/" && bash -c "$(curl -fsSL https://ghproxy.com/https://raw.githubusercontent.com/LNSSPsd/PhoenixBuilder/main/install.sh)" #镜像站2
 
 export PB_USE_GH_REPO=1 && export GH_DOMAIN="https://hub.gitmirror.com/https://github.com/" && bash -c "$(curl -fsSL raw.gitmirror.com/LNSSPsd/PhoenixBuilder/main/install.sh)" #镜像站3
