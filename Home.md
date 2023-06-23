@@ -6,7 +6,7 @@
 
 点击注册，依次输入`用户名`、`密码`、`验证码`
 
-> 注:如果不给你注册，那可能是因: `你用户名重复(解决方法:换一个名字)`、`验证码输入错了(这验证码我感觉挺阴间的)`、`单纯网卡了`
+> 注:如果不给你注册，那可能是因: `你用户名重复(解决方法:换一个名字)`、`验证码输入错了`、`单纯网卡了`
 
 ### 下单购买FB使用权
 
@@ -26,7 +26,7 @@
 
 #### 安装Termux
 
-[点击此处下载](https://raw.fastbbs.top/com.termux_118.apk)
+[点击此处下载](https://github.com/termux/termux-app/releases/download/v0.118.0/termux-app_v0.118.0+github-debug_universal.apk)
 
 #### 开始部署
 
