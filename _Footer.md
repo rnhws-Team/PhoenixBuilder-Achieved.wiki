@@ -9,7 +9,7 @@
                 <a href="https://qun.qq.com/qqweb/qunpro/share?_wv=3&_wwv=128&appChannel=share&inviteCode=1XcbxOydqwj&from=181074&biz=ka">官方QQ频道</a>
             </p>
             <p>
-                <p align="center">内容版本: 23060801 Powered By rnhws</p>
+                <p align="center">内容版本: 23062301 Powered By rnhws</p>
             </p>
         </div>
     </div>
